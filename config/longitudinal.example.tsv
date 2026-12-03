@@ -1,0 +1,5 @@
+subject	visit	age	days_from_V1	outcome	sex	study	mean_fd
+HCA0000001	V1	60.0	0	0.25	F	HCA	0.12
+HCA0000001	V2	62.1	767	0.20	F	HCA	0.11
+HCA0000002	V1	71.2	0	-0.10	M	AABC	0.16
+HCA0000002	V2	73.3	767	-0.17	M	AABC	0.18

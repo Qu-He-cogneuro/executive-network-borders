@@ -1,0 +1,2 @@
+target_subject	source_subject	labels	template
+100307	103111	/absolute/path/to/target.labels.dlabel.nii	/absolute/path/to/template.dscalar.nii

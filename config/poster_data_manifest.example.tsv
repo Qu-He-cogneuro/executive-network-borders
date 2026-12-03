@@ -1,0 +1,5 @@
+subject	contrast	path	map_name
+103111	wm_2bk_gt_0bk	/absolute/path/to/cope.dscalar.nii	2BK-0BK
+103111	relational_hard_gt_easy	/absolute/path/to/cope.dscalar.nii	RELATIONAL
+103111	math_gt_story	/absolute/path/to/cope.dscalar.nii	MATH-STORY
+HCA9605281_V1	carit_nogo_gt_go	/absolute/path/to/cope.dscalar.nii	NOGO-GO

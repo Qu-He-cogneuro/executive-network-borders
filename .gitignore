@@ -1,0 +1,33 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+.matplotlib-cache/
+.DS_Store
+~$*
+
+# Data and generated outputs are never committed
+data/raw/
+data/external/
+data/interim/
+data/processed/
+derivatives/
+checkpoints/
+*.nii
+*.nii.gz
+*.mat
+*.npz
+*.npy
+*.pkl
+*.zip
+*.tar.gz
+
+# Project-specific
+outputs/
+results/
+config/pilot.env
+resources/*.nii

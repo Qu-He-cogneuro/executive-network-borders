@@ -1,0 +1,2 @@
+session	dwi	bval	bvec	mask	response_wm	response_gm	response_csf	fod_wm	fod_gm	fod_csf	five_tissue	parcellation
+HCA0000001_V1	/absolute/path/data.nii.gz	/absolute/path/bvals	/absolute/path/bvecs	/absolute/path/nodif_brain_mask.nii.gz	/analysis/HCA0000001_V1/response_wm.txt	/analysis/HCA0000001_V1/response_gm.txt	/analysis/HCA0000001_V1/response_csf.txt	/analysis/HCA0000001_V1/wmfod.mif	/analysis/HCA0000001_V1/gmfod.mif	/analysis/HCA0000001_V1/csffod.mif	/absolute/path/5tt.mif	/absolute/path/MMP1_native_dwi_nodes.nii.gz

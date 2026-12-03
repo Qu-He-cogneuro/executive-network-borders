@@ -1,0 +1,7 @@
+roi	path	map_name
+md_core	/absolute/path/to/md_masks.dscalar.nii	MD_CORE
+md_penumbra	/absolute/path/to/md_masks.dscalar.nii	MD_PENUMBRA
+md_dmn_interface	/absolute/path/to/interface_masks.dscalar.nii	MD_DMN
+md_dan_interface	/absolute/path/to/interface_masks.dscalar.nii	MD_DAN
+md_con_interface	/absolute/path/to/interface_masks.dscalar.nii	MD_CON
+md_interior	/absolute/path/to/interface_masks.dscalar.nii	MD_INTERIOR

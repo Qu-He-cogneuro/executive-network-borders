@@ -1,0 +1,2 @@
+subject	task	path	design	confounds
+HCA9605281_V1	CARIT	/absolute/path/to/CARIT.dtseries.nii	/absolute/path/to/CARIT_complete_FIR_design.tsv	/absolute/path/to/confounds.tsv

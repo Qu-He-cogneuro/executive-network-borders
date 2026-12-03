@@ -1,0 +1,4 @@
+gradient	path	map_name
+G1_sensory_association	/absolute/path/to/gradients.dscalar.nii	G1
+G2_visual_somatomotor	/absolute/path/to/gradients.dscalar.nii	G2
+G3_control_representation	/absolute/path/to/gradients.dscalar.nii	G3

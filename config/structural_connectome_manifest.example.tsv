@@ -1,0 +1,2 @@
+subject	visit	weights	lengths	coordinates	functional
+HCA0000001	V1	/analysis/HCA0000001_V1/connectome_sift2.csv	/analysis/HCA0000001_V1/connectome_length.csv	/analysis/common/MMP1_centroids.tsv	/analysis/HCA0000001_V1/functional_connectivity.tsv

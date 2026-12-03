@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assem-hcp-pilot"
+version = "0.1.0"
+description = "Reproducible Assem et al. task-fMRI analyses for HCP-style CIFTI data"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "nibabel>=5.1",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+  "statsmodels>=0.14"
+]
+
+[project.scripts]
+assem-hcp = "assem_hcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

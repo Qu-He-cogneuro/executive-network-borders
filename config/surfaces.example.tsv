@@ -1,0 +1,3 @@
+subject	hemisphere	midthickness	area_metric
+103111	L	/absolute/path/to/103111.L.midthickness.32k_fs_LR.surf.gii	/absolute/path/to/103111.L.midthickness_va.32k_fs_LR.shape.gii
+103111	R	/absolute/path/to/103111.R.midthickness.32k_fs_LR.surf.gii	/absolute/path/to/103111.R.midthickness_va.32k_fs_LR.shape.gii
